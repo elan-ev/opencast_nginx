@@ -1,9 +1,8 @@
 ansible
-ansible-core>=2.11
+ansible-core>=2.11,<2.19
 ansible-lint
 dnspython
 yamllint
-molecule
-molecule-plugins
-molecule-plugins[docker]
-molecule-plugins[podman]
+molecule==6.0.3
+molecule-plugins[docker]==23.5.3
+molecule-plugins[podman]==23.5.3
